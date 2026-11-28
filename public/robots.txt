@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /internal-access
+Disallow: /admin
+Disallow: /portal
